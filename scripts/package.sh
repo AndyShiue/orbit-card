@@ -9,9 +9,9 @@ stage=$(mktemp -d "$target/package.XXXXXXXX")
 name="OrbitCard-$version"
 out="$stage/$name"
 mkdir -p "$out/assets"
-cp README.md example.json assets/OFL.txt "$out/"
+cp README.md example.json LICENSE assets/OFL.txt "$out/"
 cp assets/ARTWORK.md "$out/assets/"
-chmod 644 "$out/"{README.md,example.json,OFL.txt,assets/ARTWORK.md}
+chmod 644 "$out/"{README.md,example.json,LICENSE,OFL.txt,assets/ARTWORK.md}
 cargo build --locked --release
 case "$(uname -s)" in
     Linux)

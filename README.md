@@ -131,6 +131,10 @@ GDK_BACKEND=x11 cargo test --locked --release --bin orbit-card
 GDK_BACKEND=wayland cargo test --locked --release --bin orbit-card
 ```
 
-## Credits
+## License and credits
 
-Orbit Card is an independent fan project unaffiliated with Computer Lunch. It includes no game artwork. Space Grotesk is distributed under the SIL Open Font License. See `assets/OFL.txt` in the source tree or `OFL.txt` in the app archive.
+Orbit Card’s original code, documentation and artwork are dedicated to the public domain under [CC0 1.0 Universal](LICENSE).
+
+Third-party components retain their own licenses. Space Grotesk is distributed under the SIL Open Font License 1.1. See `assets/OFL.txt` in the source tree or `OFL.txt` in the app archive.
+
+Orbit Card is an independent fan project unaffiliated with Computer Lunch. It includes no game artwork.

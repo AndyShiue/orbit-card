@@ -10,7 +10,7 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Build failed' }
     $exe = Join-Path $stage 'OrbitCard.exe'
     Copy-Item -LiteralPath (Join-Path $target 'release/orbit-card.exe') -Destination $exe
-    Copy-Item -LiteralPath README.md,example.json,assets/OFL.txt -Destination $stage
+    Copy-Item -LiteralPath README.md,example.json,LICENSE,assets/OFL.txt -Destination $stage
     Copy-Item -LiteralPath assets/ARTWORK.md -Destination (Join-Path $stage 'assets')
     & $exe --render (Join-Path $stage 'example.json') (Join-Path $stage 'Example.png') | Out-Null
     if ($LASTEXITCODE -ne 0) { throw 'Example export failed' }

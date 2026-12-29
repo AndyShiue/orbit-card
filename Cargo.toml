@@ -2,10 +2,11 @@
 name = "orbit-card"
 description = "An offline desktop editor for sharing Cell to Singularity progress cards"
 version = "1.0.0"
+license = "CC0-1.0"
 publish = false
 edition = "2024"
 include = [
-    "/src/", "/ui/", "/examples/", "/scripts/", "/build.rs", "/README.md", "/example.json", "/Example.png",
+    "/src/", "/ui/", "/examples/", "/scripts/", "/build.rs", "/LICENSE", "/README.md", "/example.json", "/Example.png",
     "/assets/*.svg", "/assets/*.ttf", "/assets/OFL.txt", "/assets/ARTWORK.md",
     "/assets/orbit.ico", "/assets/orbit.png", "/assets/catalog.json", "/tauri.conf.json",
 ]
