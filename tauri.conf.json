@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Orbit Card",
+  "identifier": "app.orbit-card.editor",
+  "build": {
+    "frontendDist": "ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "security": {
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src ipc: http://ipc.localhost; base-uri 'none'; form-action 'none'",
+      "capabilities": [
+        {
+          "identifier": "editor",
+          "windows": ["main"],
+          "permissions": ["core:event:allow-listen"]
+        }
+      ]
+    }
+  },
+  "bundle": {
+    "icon": ["assets/orbit.ico", "assets/orbit.png"]
+  }
+}

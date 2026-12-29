@@ -1,0 +1,46 @@
+[package]
+name = "orbit-card"
+description = "An offline desktop editor for sharing Cell to Singularity progress cards"
+version = "1.0.0"
+publish = false
+edition = "2024"
+include = [
+    "/src/", "/ui/", "/examples/", "/scripts/", "/build.rs", "/README.md", "/example.json",
+    "/assets/*.svg", "/assets/*.ttf", "/assets/OFL.txt", "/assets/ARTWORK.md",
+    "/assets/orbit.ico", "/assets/orbit.png", "/assets/catalog.json", "/tauri.conf.json",
+]
+
+# AppKit needs the editor on the process main thread. Run it explicitly with
+# cargo test --bin orbit-card so the default library tests stay headless.
+[[bin]]
+name = "orbit-card"
+test = false
+harness = false
+
+[build-dependencies]
+tauri-build = "2"
+
+[dependencies]
+base64 = "0.22"
+resvg = { version = "0.46", default-features = false, features = ["text", "system-fonts"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = "2"
+tauri-plugin-dialog = "2"
+ttf-parser = "0.25"
+png = "0.17"
+tempfile = "3"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+gtk = "0.18"
+
+[target.'cfg(not(target_os = "linux"))'.dependencies]
+# Startup errors can occur before Tauri's dialog plugin is available.
+rfd = { version = "0.17", default-features = false }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[profile.release]
+strip = true

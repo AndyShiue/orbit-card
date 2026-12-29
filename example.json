@@ -1,0 +1,105 @@
+{
+  "player": "Nova",
+  "date": "2026-12-28",
+  "level": "86",
+  "metabits": "4.72e36",
+  "knowledge": "1.83e29",
+  "event_badges": "148",
+  "upgrades": [
+    {
+      "name": "Entropy Tapping Power",
+      "multiplier": "1.15"
+    },
+    {
+      "name": "Idea Tapping Power",
+      "multiplier": "1.09"
+    },
+    {
+      "name": "Primordial Boost",
+      "multiplier": "1.50"
+    },
+    {
+      "name": "Ancient Boost",
+      "multiplier": "1.40"
+    },
+    {
+      "name": "Ocean Boost",
+      "multiplier": "1.35"
+    },
+    {
+      "name": "Land Boost",
+      "multiplier": "1.25"
+    },
+    {
+      "name": "Entropy Boost",
+      "multiplier": "1.90"
+    },
+    {
+      "name": "Idea Boost",
+      "multiplier": "1.70"
+    },
+    {
+      "name": "Metabit Crystal Boost",
+      "multiplier": "1.60"
+    },
+    {
+      "name": "Knowledge Crystal Boost",
+      "multiplier": "1.50"
+    }
+  ],
+  "modules": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Delta",
+    "Epsilon",
+    "Zeta",
+    "Eta",
+    "Theta",
+    "Lambda",
+    "Mu",
+    "Omicron",
+    "Pi",
+    "Rho",
+    "Tau",
+    "Phi"
+  ],
+  "darwinium": [
+    "Amoeba",
+    "Tardigrade",
+    "Sea Pen",
+    "Angler Fish",
+    "Manta Ray",
+    "Anteater",
+    "Sphinx",
+    "Trojan Horse",
+    "Tiger",
+    "Silk Road",
+    "Axolotl",
+    "Galileo's Telescope",
+    "Model T"
+  ],
+  "logits": [
+    "Bacteriophage",
+    "Capybara",
+    "Hedgehog",
+    "Fungi Artifact",
+    "Gorilla",
+    "Rhino",
+    "Giant Squid",
+    "Dog Domestication",
+    "Cat Domestication",
+    "Pyramids",
+    "Great Wall",
+    "Great Library",
+    "Oxford University",
+    "Money Artifact",
+    "Taj Mahal",
+    "Poison Frog",
+    "Parrot",
+    "Encyclopedia",
+    "Scallop",
+    "Big Ben"
+  ],
+  "customize": "2.45"
+}

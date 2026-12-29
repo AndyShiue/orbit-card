@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="512" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Original Orbit Card symbols. Each top-level group names an optional PNG. -->
+  <defs>
+    <linearGradient id="tone0" x2=".45" y2="1"><stop stop-color="#50908f"/><stop offset="1" stop-color="#16384b"/></linearGradient>
+    <linearGradient id="tone1" x2=".45" y2="1"><stop stop-color="#6954a8"/><stop offset="1" stop-color="#292349"/></linearGradient>
+    <linearGradient id="tone2" x2=".45" y2="1"><stop stop-color="#ab5c5c"/><stop offset="1" stop-color="#48253b"/></linearGradient>
+    <linearGradient id="tone3" x2=".45" y2="1"><stop stop-color="#4b7fb1"/><stop offset="1" stop-color="#172f57"/></linearGradient>
+    <linearGradient id="tone4" x2=".45" y2="1"><stop stop-color="#b67c3e"/><stop offset="1" stop-color="#452f21"/></linearGradient>
+    <linearGradient id="tone5" x2=".45" y2="1"><stop stop-color="#589562"/><stop offset="1" stop-color="#1a423e"/></linearGradient>
+    <linearGradient id="tone6" x2=".45" y2="1"><stop stop-color="#a45482"/><stop offset="1" stop-color="#462043"/></linearGradient>
+    <linearGradient id="tone7" x2=".45" y2="1"><stop stop-color="#556dbd"/><stop offset="1" stop-color="#292650"/></linearGradient>
+    <g id="tile">
+      <rect width="64" height="64" rx="5"/>
+      <circle cx="32" cy="32" r="28.5" fill="none" stroke="white" opacity=".13" stroke-width=".8"/>
+      <path fill="white" opacity=".5" d="M8 4 9 7 12 8 9 9 8 12 7 9 4 8 7 7ZM56 50 57 54 61 55 57 56 56 60 55 56 51 55 55 54Z"/>
+    </g>
+  </defs>
+  <g id="rank" transform="translate(0 0)" stroke-width="3.4">
+    <path fill="#18495a" stroke="#c6fffa" d="M32 3 57 17V47L32 61 7 47V17Z"/><path fill="#509fbe" d="M32 3 18 23 7 17ZM57 17 46 23 32 3ZM7 47 32 48 32 61ZM46 23 57 47 32 48Z"/><path stroke="#c6fffa" stroke-width="2.3" d="M7 17 18 23H46L57 17M7 47 18 23 32 3 46 23 57 47 32 48 7 47M18 23 32 48 46 23M32 48V61"/>
+  </g>
+  <g id="game_logo" transform="translate(64 0)" stroke-width="3.4">
+    <g stroke="#73f5dc" stroke-width=".95"><circle cx="32" cy="23" r="13" fill="#122f49"/><ellipse cx="32" cy="23" rx="19" ry="5.9" transform="rotate(-33 32 23)"/><circle cx="32" cy="23" r="4" fill="#73f5dc"/><circle cx="21" cy="16" r="2.1" fill="white" stroke="none"/><path d="M49 25v6m-3-3h6M13 19v4m-2-2h4"/></g><text x="32" y="49" font-family="Space Grotesk" font-weight="700" text-anchor="middle" font-size="7" fill="#e7f5ff" stroke="none">Cell to Singularity</text>
+  </g>
+  <g id="badge_ocean" transform="translate(128 0)" stroke-width="3.4">
+    <circle cx="32" cy="32" r="29" stroke="#acfffe" fill="#0e496c"/><path stroke="#83eee8" d="M10 33Q19 44 29 28T53 24M13 43Q24 51 34 38T54 35"/><circle cx="21" cy="20" r="5" stroke="none" fill="#fff8bf"/>
+  </g>
+  <g id="badge_tea" transform="translate(192 0)" stroke-width="3.4">
+    <circle cx="32" cy="32" r="29" stroke="#cdf5b5" fill="#205749"/><path stroke="#b1eda4" d="M14 48 42 21M18 44Q10 18 49 15 51 48 18 44Z"/>
+  </g>
+  <g id="badge_webb" transform="translate(256 0)" stroke-width="3.4">
+    <circle cx="32" cy="32" r="29" stroke="#ffdba0" fill="#874423"/><path d="m32 9 6 16 15 7-15 7-6 16-6-16-15-7 15-7Z" fill="#ffdf8e" stroke="none"/>
+  </g>
+  <g id="metabits" transform="translate(320 0)" stroke-width="3.4">
+    <path fill="#683bb5" stroke="#e2cafa" d="M31 3 54 16V44L31 60 9 46V18Z"/><path fill="#b382ff" d="M9 18 31 3 54 16 31 32Z"/><path fill="#9c65f0" d="M9 18 31 32V60L9 46Z"/><path stroke="#f4ddff" stroke-width="2.6" d="M9 18 31 32 54 16M31 32V60M21 11 43 24V39M20 26V43"/>
+  </g>
+  <g id="knowledge" transform="translate(384 0)" stroke-width="3.4">
+    <path fill="#a44c20" stroke="#ffdd91" d="M32 5 55 17V47L32 59 9 47V17Z"/><path stroke="#fff6cd" d="M32 45Q26 39 18 39V21Q27 20 32 26 37 20 46 21V39Q38 39 32 45ZM32 26V45"/>
+  </g>
+  <g id="darwinium" transform="translate(448 0)" stroke-width="3.4">
+    <path stroke="#f6d8ff" fill="#933cbb" d="M4 24 17 9H47L60 24 32 56Z"/><path fill="#f3abff" d="M4 24 17 9H47L60 24Z"/><path fill="#d15bee" d="M20 24 32 9 44 24 32 56Z"/><path stroke-width="2.4" stroke="white" d="M4 24H60M20 24 32 9 44 24 32 56Z"/>
+  </g>
+  <g id="logits" transform="translate(512 0)" stroke-width="3.4">
+    <path stroke="#ffd270" fill="#9f531a" d="M32 3 57 17V47L32 61 7 47V17Z"/><path fill="#ffd065" d="M32 3 57 17 32 32 7 17ZM32 34 57 20V45L32 59Z"/><path stroke="#fff4c8" stroke-width="3" d="M7 17 32 32 57 17M32 32V60M19 11 45 25V39M20 25V41L32 48"/>
+  </g>
+  <g id="entropy" transform="translate(576 0)" stroke-width="3.4">
+    <g transform="rotate(-30 32 32)"><ellipse cx="32" cy="32" rx="28" ry="10" stroke="#66e6ff"/><ellipse cx="32" cy="32" rx="10" ry="28" stroke="#96b3ff"/><circle cx="32" cy="32" r="6.5" fill="#ff9cde"/></g>
+  </g>
+  <g id="idea" transform="translate(0 64)" stroke-width="3.4">
+    <path fill="#ffc451" stroke="#fff3b0" d="M24 43C24 34 13 34 13 22 13-2 51-2 51 22 51 34 40 34 40 43Z"/><path stroke="#fff5c7" stroke-width="4.5" d="M32 41V29L24 21M32 29 40 21M25 51H39M29 59H35"/>
+  </g>
+  <g id="simulation_speed" transform="translate(64 64)" stroke-width="3.4">
+    <path stroke="#83f4d4" stroke-width="5" d="M9 49A27 27 0 1 1 55 49M12 34H17M19 19 23 23M32 14V19M47 19 35 37M47 34H52"/><circle cx="32" cy="40" r="6" fill="#d0fff6"/>
+  </g>
+  <g id="hand" transform="translate(128 64)" stroke-width="3.4">
+    <path fill="#f3f6ff" stroke="#18213c" stroke-width="2" d="M15 43C10 38 9 29 16 31L23 36V10C23 3 32 3 32 10V24Q38 20 41 26 48 23 49 30 56 29 56 37V42L49 58H27Z"/>
+  </g>
+  <g id="nanobot" transform="translate(192 64)" stroke-width="3.4">
+    <g stroke="#f5f7ff" stroke-width="4"><rect x="10" y="17" width="44" height="36" rx="10"/><path d="M3 30V40M61 30V40M32 17V8M22 29V34M42 29V34M26 43H38"/><circle cx="32" cy="6" r="2"/></g>
+  </g>
+  <g id="primordial" transform="translate(256 64)" stroke-width="3.4">
+    <g stroke="#f5f7ff" stroke-width="4"><path d="M7 29Q6 7 28 6C49 4 62 25 55 42S26 63 17 51Q9 45 7 29Z"/><circle cx="29" cy="28" r="10"/><circle cx="41" cy="44" r="3"/></g>
+  </g>
+  <g id="ancient" transform="translate(320 64)" stroke-width="3.4">
+    <path fill="#ffeed6" d="M36 3C41 18 13 24 27 39 30 32 36 30 40 24 65 45 46 60 31 60 7 59 4 37 14 24 14 29 16 30 18 31 15 18 29 16 36 3Z"/><path fill="#f58941" d="M33 36Q15 58 32 58 46 55 33 36Z"/>
+  </g>
+  <g id="ocean" transform="translate(384 64)" stroke-width="3.4">
+    <path stroke="#d6f9ff" stroke-width="6" d="M5 18Q12 9 23 16T42 16Q52 9 59 16M5 34Q12 25 23 32T42 32Q52 25 59 32M5 50Q12 41 23 48T42 48Q52 41 59 48"/>
+  </g>
+  <g id="modern" transform="translate(448 64)" stroke-width="3.4">
+    <g stroke="#f1f8ff" stroke-width="4"><rect x="14" y="14" width="36" height="36" rx="4"/><rect x="25" y="25" width="14" height="14" rx="2"/><path d="M23 5V14M41 5V14M23 50V59M41 50V59M5 23H14M5 41H14M50 23H59M50 41H59"/></g>
+  </g>
+  <g id="land" transform="translate(512 64)" stroke-width="3.4">
+    <path stroke="#f2fff2" stroke-width="4" fill="#5b897b" d="M4 51 24 12 36 34 45 21 60 51ZM24 51 36 34"/><path fill="white" d="M15 31 24 12 33 30 24 25Z"/>
+  </g>
+  <g id="future" transform="translate(576 64)" stroke-width="3.4">
+    <path fill="#f0efff" d="M17 37C24 20 43 6 58 6 58 21 46 40 27 48ZM14 35 4 32 16 20H26ZM30 50 33 60 45 48V38Z"/><circle cx="41" cy="23" r="6" fill="#3265ae"/><path stroke="#ffd292" d="M16 45 6 55M20 51 14 57"/>
+  </g>
+  <g id="amoeba" transform="translate(0 128)" stroke="#c7eeff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone3)" stroke="none"/><path d="M25 11Q38 4 43 18C49 29 61 20 56 36 52 44 43 38 40 49 36 61 22 56 21 45 21 37 6 38 9 27 11 18 20 25 25 11Z"/><circle cx="33" cy="30" r="8"/><circle cx="43" cy="33" r="2"/><circle cx="23" cy="24" r="2"/>
+  </g>
+  <g id="tardigrade" transform="translate(64 128)" stroke="#d4ffb1" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone5)" stroke="none"/><path d="M10 37Q6 13 33 16 55 16 55 34 55 43 49 43V49H42L39 41H33V49H26L24 41H19L17 48H10L12 39ZM22 18Q17 26 21 35M35 17Q29 25 34 35M46 20Q42 24 44 32"/><circle cx="48" cy="30" r="1.5"/>
+  </g>
+  <g id="sea_pen" transform="translate(128 128)" stroke="#ffdafa" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone6)" stroke="none"/><path d="M27 56Q28 36 39 8M28 49 14 30M30 41 16 21M33 32 22 15M35 23 30 10M29 47 48 39M32 36 52 28M35 27 53 18M38 18 48 10"/>
+  </g>
+  <g id="angler_fish" transform="translate(192 128)" stroke="#c7daff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone7)" stroke="none"/><path d="M47 26Q31 12 18 34L8 25 9 49 18 42Q34 56 50 45L41 38 55 33ZM37 21C32 5 58 5 55 17M18 34V42M28 26Q22 35 29 45"/><circle cx="54" cy="19" r="3"/><circle cx="37" cy="30" r="2"/>
+  </g>
+  <g id="manta_ray" transform="translate(256 128)" stroke="#c7eeff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone3)" stroke="none"/><path d="M32 43C21 34 14 36 5 14 18 21 20 13 27 21L29 16H35L37 21C44 13 46 21 59 14 50 36 43 34 32 43ZM32 43Q34 50 27 56M24 26 32 32 40 26"/>
+  </g>
+  <g id="anteater" transform="translate(320 128)" stroke="#ffe9ad" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone4)" stroke="none"/><path d="M7 38Q20 4 41 22L56 39 53 42 40 35 37 49H30V40H23L20 49H13V35ZM28 21Q27 30 40 35M9 38 7 48M38 27h1"/>
+  </g>
+  <g id="lascaux" transform="translate(384 128)" stroke="#ffe1bf" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone2)" stroke="none"/><path d="M7 51Q8 11 28 10 53 7 57 51H44Q44 24 31 24 18 24 20 51ZM14 30 21 33M39 13 36 24M47 47 55 46M28 52V41M25 42 31 37 37 42 33 45Z"/>
+  </g>
+  <g id="ibex" transform="translate(448 128)" stroke="#ffe9ad" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone4)" stroke="none"/><path d="M22 25C13 23 14 10 22 9 5 5 4 27 22 32M42 25C51 23 50 10 42 9 59 5 60 27 42 32M20 28 27 21H37L44 28 38 48 32 55 26 48ZM25 33l2 1M39 33l-2 1M29 44H35"/>
+  </g>
+  <g id="sphinx" transform="translate(512 128)" stroke="#f5d7ff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone1)" stroke="none"/><path d="M9 53H56M14 46 18 35H34L30 18 38 10H47L53 18V23H49V30H43L46 44H55V52H10V47H21L25 41M31 18H51M38 19 35 32M32 45H42"/>
+  </g>
+  <g id="seal" transform="translate(576 128)" stroke="#b3fff5" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone0)" stroke="none"/><path d="M6 32 17 37C24 29 33 35 36 20 37 9 53 9 53 22L58 25 51 30Q44 55 18 43L9 51ZM38 33Q29 38 30 45M46 20H47M49 26l8 4"/>
+  </g>
+  <g id="skyhook" transform="translate(0 192)" stroke="#c7daff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone7)" stroke="none"/><circle cx="31" cy="32" r="8"/><path d="M25 38 13 50Q9 55 7 47M37 26 49 14Q55 8 57 16M27 27 13 13M35 37 49 51M8 25Q11 8 31 8M56 37Q53 55 34 56"/><circle cx="13" cy="13" r="4"/><circle cx="49" cy="51" r="4"/>
+  </g>
+  <g id="trojan_horse" transform="translate(64 192)" stroke="#ffe1bf" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone2)" stroke="none"/><path d="M13 45H53M16 44 12 24H31L37 9H47L56 22 48 25 43 21 46 44M15 33H43M20 24 31 33 39 24M23 33 37 44M10 24 7 33"/><circle cx="19" cy="51" r="5"/><circle cx="46" cy="51" r="5"/>
+  </g>
+  <g id="colossus" transform="translate(128 192)" stroke="#ffe9ad" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone4)" stroke="none"/><circle cx="32" cy="16" r="6"/><path d="M10 54H24M40 54H54M19 54 27 35 23 23H41L37 35 45 54M25 24 14 19 11 9M39 24 48 31 42 38M27 35H37M21 48 32 36 43 48M27 11 24 7M32 9V5M37 11 40 7"/>
+  </g>
+  <g id="tiger" transform="translate(192 192)" stroke="#ffe1bf" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone2)" stroke="none"/><path d="M14 22C5 14 16 5 23 15Q32 11 41 15C48 5 59 14 50 22L54 35 44 49 32 55 20 49 10 35ZM32 15V25M22 17 26 23M42 17 38 23M11 32 18 35M53 32 46 35M20 29 25 31M44 29 39 31M28 38H36L32 42ZM26 46 32 42 38 46"/>
+  </g>
+  <g id="humanoid_robot" transform="translate(256 192)" stroke="#b3fff5" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone0)" stroke="none"/><rect x="21" y="8" width="22" height="16" rx="6"/><path d="M26 16H38M17 31H47L41 49H23ZM17 31 10 36 8 48M47 31 54 36 56 48M26 49V56M38 49V56"/><circle cx="32" cy="39" r="4"/>
+  </g>
+  <g id="silk_road" transform="translate(320 192)" stroke="#ffe9ad" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone4)" stroke="none"/><path d="M7 48H56M9 41 19 27 26 32 37 16 56 41M24 47Q42 43 27 39T37 31M46 26 37 28 32 24"/><circle cx="18" cy="15" r="6"/>
+  </g>
+  <g id="magellan" transform="translate(384 192)" stroke="#c7eeff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone3)" stroke="none"/><path d="M7 38 17 49H46L56 38ZM32 38V8L51 32H32M27 15 12 32H27ZM9 55Q15 51 23 55T39 55 55 55"/>
+  </g>
+  <g id="axolotl" transform="translate(448 192)" stroke="#ffdafa" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone6)" stroke="none"/><path d="M15 39Q8 16 32 17 56 16 49 39 46 49 32 49T15 39ZM14 25 6 18M13 32 5 30M15 40 7 45M50 25 58 18M51 32 59 30M49 40 57 45M22 31h1M42 31h-1M27 38Q32 43 37 38"/>
+  </g>
+  <g id="newton" transform="translate(512 192)" stroke="#f5d7ff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone1)" stroke="none"/><path d="M18 25 45 12 51 25 24 38ZM21 32 12 36 10 30M44 10 52 27M34 34 20 55M34 34 48 55M34 34V55M29 21 35 32"/>
+  </g>
+  <g id="penguins" transform="translate(576 192)" stroke="#c7eeff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone3)" stroke="none"/><path d="M17 42C14 14 21 8 32 8S50 15 47 42L41 52H23ZM17 28 8 41 16 38M47 28 56 41 48 38M20 55 26 52M44 55 38 52M27 22 32 27 37 22ZM22 45C22 24 42 24 42 45M26 17h1M37 17h1"/>
+  </g>
+  <g id="blue_sea_dragon" transform="translate(0 256)" stroke="#b3fff5" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone0)" stroke="none"/><path d="M32 55C31 44 19 21 32 8 45 21 33 44 32 55ZM26 25 8 13M26 22 16 8M26 29 7 22M29 40 14 35M28 36 16 29M38 25 56 13M38 22 48 8M38 29 57 22M35 40 50 35M36 36 48 29"/>
+  </g>
+  <g id="model_t" transform="translate(64 256)" stroke="#d4ffb1" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone5)" stroke="none"/><path d="M11 42 13 30H48L55 39 53 45H48M25 45H37M17 29 21 16H40L44 29M16 15H44M31 16V30M49 30V24"/><circle cx="18" cy="45" r="6"/><circle cx="44" cy="45" r="6"/>
+  </g>
+  <g id="lunar_mass_driver" transform="translate(128 256)" stroke="#c7daff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone7)" stroke="none"/><path d="M7 52Q32 37 57 52M14 43 44 13 51 20 24 47M27 41 39 46 37 33M20 37 26 43M27 30 33 36M34 23 40 29M49 11 54 6M53 16 58 11"/><circle cx="14" cy="17" r="6"/>
+  </g>
+  <g id="mantis_shrimp" transform="translate(192 256)" stroke="#ffe1bf" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone2)" stroke="none"/><path d="M14 26C41 14 59 34 44 47Q38 52 27 47L22 54 19 41Q49 47 34 31L19 34ZM25 23 27 31M36 24 33 30M44 29 38 33M47 39H39M15 30 8 37 15 39M11 19 7 12"/><circle cx="17" cy="20" r="4"/><circle cx="27" cy="15" r="4"/>
+  </g>
+  <g id="cyborg" transform="translate(256 256)" stroke="#f5d7ff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone1)" stroke="none"/><path d="M32 8 46 13 51 30 46 44 37 54H27L18 44 13 30 18 13ZM32 9V38H27M23 33 19 29H26M28 46H36M38 20V12M49 40H40V36"/><circle cx="40" cy="29" r="6"/>
+  </g>
+  <g id="bacteriophage" transform="translate(320 256)" stroke="#c7daff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone7)" stroke="none"/><path d="M32 6 44 13V26L32 33 20 26V13ZM20 13 32 20 44 13M32 20V42M24 42H40M32 37 17 41 10 53M32 37 47 41 54 53M26 42 23 56M38 42 41 56"/>
+  </g>
+  <g id="capybara" transform="translate(384 256)" stroke="#ffe9ad" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone4)" stroke="none"/><path d="M11 38V25Q12 17 26 18C22 8 34 8 34 17Q48 18 50 27L56 33V44Q54 52 42 52H21ZM36 43V36Q37 30 46 30H51M39 40 43 44H52M45 35H46M28 26H31M19 22 14 29"/>
+  </g>
+  <g id="hedgehog" transform="translate(448 256)" stroke="#ffe1bf" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone2)" stroke="none"/><path d="M10 42 6 33 13 32 7 23 18 25 16 13 25 19 30 8 35 19 45 12 44 24 53 22 48 31 57 40Q49 49 36 49H19ZM28 49Q27 29 47 30M17 49V54M39 49V54M41 38h1M54 41H56M18 35 20 30M29 30 32 24"/>
+  </g>
+  <g id="fungi" transform="translate(512 256)" stroke="#ffdafa" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone6)" stroke="none"/><path d="M8 33Q8 11 32 11T56 33ZM27 33 23 50Q32 56 41 50L37 33M22 40H42"/><circle cx="25" cy="22" r="4"/><circle cx="40" cy="25" r="3"/>
+  </g>
+  <g id="gorilla" transform="translate(576 256)" stroke="#b3fff5" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone0)" stroke="none"/><path d="M16 23Q18 9 32 9T48 23C59 19 59 39 50 37Q48 54 32 54T14 37C5 39 5 19 16 23ZM20 24 32 27 44 24M23 30H26M38 30H41"/><ellipse cx="32" cy="41" rx="13" ry="10"/><path d="M28 37h1M36 37H35M26 45H38"/>
+  </g>
+  <g id="rhino" transform="translate(0 320)" stroke="#c7eeff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone3)" stroke="none"/><path d="M9 25Q23 11 37 23L40 15 45 28 54 18 53 40 42 43 31 39V50H24V41H18V50H10ZM33 21Q28 33 41 42M40 33h1M9 27 5 40"/>
+  </g>
+  <g id="giant_squid" transform="translate(64 320)" stroke="#ffe9ad" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone4)" stroke="none"/><path d="M32 7Q44 16 45 34H19Q20 16 32 7ZM21 24 13 31 19 34M43 24 51 31 45 34M27 26h1M37 26h-1M23 35Q26 43 16 46T12 55M29 35Q33 43 26 55M35 35Q31 43 38 55M41 35Q38 43 48 46T52 55"/>
+  </g>
+  <g id="gobekli" transform="translate(128 320)" stroke="#c7eeff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone3)" stroke="none"/><path d="M7 53H57M18 53V23H11V12H35V23H28V53M38 53V33H33V24H54V33H48V53M19 29 24 36 19 39M42 43l5 5"/>
+  </g>
+  <g id="dog_domestication" transform="translate(192 320)" stroke="#ffe1bf" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone2)" stroke="none"/><path d="M17 18Q32 10 47 18L49 33Q46 53 32 53T15 33ZM17 18Q12 12 8 24L6 35Q12 40 16 30M47 18Q52 12 56 24L58 35Q52 40 48 30M23 28h1M41 28h-1M28 36H36L32 40ZM26 43Q32 47 38 43"/>
+  </g>
+  <g id="cat_domestication" transform="translate(256 320)" stroke="#d4ffb1" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone5)" stroke="none"/><path d="M13 30 12 10 25 19Q32 16 39 19L52 10 51 30C57 57 7 57 13 30ZM22 30h2M42 30h-2M29 36 32 39 35 36M7 34 20 37M7 44 20 41M57 34 44 37M57 44 44 41"/>
+  </g>
+  <g id="orbital_protection" transform="translate(320 320)" stroke="#f5d7ff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone1)" stroke="none"/><path d="M32 7Q41 14 51 14V29Q51 47 32 56 13 47 13 29V14Q23 14 32 7Z"/><circle cx="32" cy="30" r="11"/><path d="M8 41Q5 34 21 28M56 19Q58 27 40 33T8 41"/>
+  </g>
+  <g id="pyramids" transform="translate(384 320)" stroke="#ffe9ad" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone4)" stroke="none"/><path d="M5 49 25 13 46 49ZM25 13 27 49M36 32 45 21 59 49H46M19 25 26 26M14 36H26"/>
+  </g>
+  <g id="hanging_gardens" transform="translate(448 320)" stroke="#d4ffb1" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone5)" stroke="none"/><path d="M7 54H57M10 54V40H54V54M16 40V26H48V40M23 26V14H41V26M11 26H53M18 14H46M7 40H57M14 40V46M20 26V34M26 40V49M38 27V33M46 40V47M32 14V21"/>
+  </g>
+  <g id="narwhal" transform="translate(512 320)" stroke="#c7eeff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone3)" stroke="none"/><path d="M7 26 17 32Q37 11 46 26C56 42 34 54 17 41L8 49 11 37ZM42 22 58 8 48 28M26 39 35 50 39 43M41 33H42M19 31V40"/>
+  </g>
+  <g id="philo" transform="translate(576 320)" stroke="#ffdafa" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone6)" stroke="none"/><path d="M26 55V44C5 34 14 8 33 8Q49 8 49 24L55 33H48V43Q47 47 39 46V55M29 25C25 14 43 14 39 24L33 29M33 35v1"/>
+  </g>
+  <g id="polar_bear" transform="translate(0 384)" stroke="#b3fff5" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone0)" stroke="none"/><path d="M15 24C3 15 16 5 23 15Q32 11 41 15C48 5 61 15 49 24L53 37Q52 54 32 54T11 37ZM23 28h1M41 28h-1M27 38H37L32 42ZM32 42V46"/><ellipse cx="32" cy="41" rx="11" ry="9"/>
+  </g>
+  <g id="nazca_lines" transform="translate(64 384)" stroke="#ffe1bf" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone2)" stroke="none"/><path d="M7 34 28 26 12 8 42 26 51 24 59 27 43 31 32 55 33 33 11 48 23 35ZM22 13 40 26M22 32 31 29M35 34 39 31"/>
+  </g>
+  <g id="great_wall" transform="translate(128 384)" stroke="#ffe9ad" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone4)" stroke="none"/><path d="M9 52 13 29H9V18H15V22H21V18H27V29H24L26 52ZM37 36 39 18H35V9H41V13H47V9H53V18H50L54 41 26 52M25 35 38 26M26 42 49 32M15 52V43Q18 38 21 43V52"/>
+  </g>
+  <g id="great_library" transform="translate(192 384)" stroke="#c7eeff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone3)" stroke="none"/><path d="M7 22 32 8 57 22ZM10 27H54M9 48H55M6 54H58M15 27V48M25 27V48M39 27V48M49 27V48"/><circle cx="32" cy="16" r="1.5"/>
+  </g>
+  <g id="oxford" transform="translate(256 384)" stroke="#ffe1bf" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone2)" stroke="none"/><path d="M10 54H54M15 54V29L24 21V12H40V21L49 29V54M15 29H49M22 35V42M42 35V42M28 54V45Q32 39 36 45V54M32 12V5M25 21H39"/>
+  </g>
+  <g id="himeji" transform="translate(320 384)" stroke="#ffdafa" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone6)" stroke="none"/><path d="M9 54H55M14 53V42H50V53M19 42V31H45V42M24 31V20H40V31M14 20Q24 19 32 9 40 19 50 20ZM10 31 23 24M54 31 41 24M6 42 18 35M58 42 46 35M28 47V52M36 47V52M32 35V38M32 24V27"/>
+  </g>
+  <g id="money" transform="translate(384 384)" stroke="#ffe9ad" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone4)" stroke="none"/><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="18"/><path d="M39 24C30 18 17 29 32 32S35 46 25 40M32 19V45"/>
+  </g>
+  <g id="taj_mahal" transform="translate(448 384)" stroke="#c7daff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone7)" stroke="none"/><path d="M6 54H58M10 54V26L13 20 16 26V54M48 54V26L51 20 54 26V54M20 54V32H44V54M21 32Q12 23 32 11 52 23 43 32M32 11V5M26 54V44Q26 40 32 37 38 40 38 44V54"/>
+  </g>
+  <g id="light_out_factory" transform="translate(512 384)" stroke="#d4ffb1" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone5)" stroke="none"/><path d="M8 53V23L24 32V23L40 32 42 12H51L55 53ZM16 41H20V46H16ZM29 41H33V46H29ZM42 41H46V46H42ZM27 9C16 20 10 9 12 7Q11 19 27 9Z"/>
+  </g>
+  <g id="poison_frog" transform="translate(576 384)" stroke="#ffe1bf" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone2)" stroke="none"/><path d="M17 28C9 15 21 9 28 19H36C43 9 55 15 47 28Q51 42 32 43T17 28ZM23 32Q32 37 41 32M18 37Q10 29 8 43L18 47 11 51M46 37Q54 29 56 43L46 47 53 51M25 42 22 53H17M39 42 42 53H47M20 23h1M44 23h-1"/>
+  </g>
+  <g id="parrots" transform="translate(0 448)" stroke="#b3fff5" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone0)" stroke="none"/><path d="M16 55 23 40V21C23 4 44 6 48 17Q58 19 55 30L45 25C43 36 40 43 30 45L27 55ZM23 24Q38 23 37 32L22 41M48 17 43 24M38 16h1"/>
+  </g>
+  <g id="encyclopedia" transform="translate(64 448)" stroke="#ffdafa" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone6)" stroke="none"/><path d="M8 15Q19 10 32 19 45 10 56 15V48Q43 44 32 52 21 44 8 48ZM32 20V52M14 24 25 27M14 32 25 35M39 27 50 24M39 35 50 32"/>
+  </g>
+  <g id="scallop" transform="translate(128 448)" stroke="#f5d7ff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone1)" stroke="none"/><path d="M26 52 9 34Q4 26 13 22 14 13 23 15 32 4 41 15 50 13 51 22 60 26 55 34L38 52ZM26 51 13 22M30 50 23 15M34 50 41 15M38 51 51 22"/>
+  </g>
+  <g id="difference_engine" transform="translate(192 448)" stroke="#ffe9ad" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone4)" stroke="none"/><g><circle cx="25" cy="25" r="13"/><circle cx="25" cy="25" r="4"/><circle cx="43" cy="43" r="9"/><path d="M25 12V6M25 38V44M12 25H6M38 25H44M16 16 12 12M34 16 38 12M16 34 12 38M43 52V57M52 43H57M34 43H30M43 34V30M43 43h1"/></g>
+  </g>
+  <g id="big_ben" transform="translate(256 448)" stroke="#c7eeff" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone3)" stroke="none"/><path d="M16 55H48M20 55V24H44V55M17 24 32 7 47 24ZM32 7V4M26 47V55M38 47V55"/><circle cx="32" cy="35" r="8"/><path d="M32 30V35L36 37"/>
+  </g>
+  <g id="shackleton" transform="translate(320 448)" stroke="#ffe1bf" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone2)" stroke="none"/><path d="M8 49Q32 37 56 49M14 46V35A18 18 0 0 1 50 35V46M14 35H50M23 34Q23 22 32 17 41 22 41 34M32 17V6H44L41 10 44 14H32M22 53h9M39 54h4"/>
+  </g>
+  <g id="hermit_crab" transform="translate(384 448)" stroke="#d4ffb1" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone5)" stroke="none"/><path d="M12 37C1 3 49 1 46 33Q28 47 12 37ZM20 34C10 17 36 11 37 27 36 35 21 33 28 25M14 39 8 48M21 40 17 53M30 40 28 53M40 38 43 51M45 35Q48 26 57 30L52 35 57 40Q48 45 45 35Z"/>
+  </g>
+  <g id="mars_rover" transform="translate(448 448)" stroke="#b3fff5" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone0)" stroke="none"/><path d="M10 47 20 36H44L54 47M32 36V47M15 36 11 25H53L49 36M25 25V14M18 14V8H32V14ZM42 25V16M40 18 49 12"/><circle cx="11" cy="49" r="5"/><circle cx="32" cy="49" r="5"/><circle cx="53" cy="49" r="5"/>
+  </g>
+  <g id="disease_eradication" transform="translate(512 448)" stroke="#b3fff5" stroke-width="2.8">
+    <use xlink:href="#tile" fill="url(#tone0)" stroke="none"/><circle cx="32" cy="32" r="23"/><circle cx="32" cy="32" r="11"/><path d="M15 49 49 15M32 21V16M32 43V48M21 32H16M43 32H48M24 24 20 20M40 40 44 44M28 28h1M35 36h1"/>
+  </g>
+</svg>
