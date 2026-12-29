@@ -44,6 +44,7 @@ window.addEventListener("DOMContentLoaded", () => {
             !$(id).title.includes(macOS ? "⌘" : "Ctrl+")) throw Error("Shortcut "+key);
       }
       if (!$('artStatus').textContent || !$('artFolder').textContent) throw Error("Artwork location");
+      if ($('finderHint').hidden === macOS) throw Error("Finder instructions");
       $('artwork').open = true;
       if ($('editor').scrollWidth > $('editor').clientWidth + 1) throw Error("Artwork panel overflow");
       $('artwork').open = false;

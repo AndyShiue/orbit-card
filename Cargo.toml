@@ -1,7 +1,7 @@
 [package]
 name = "orbit-card"
 description = "An offline desktop editor for sharing Cell to Singularity progress cards"
-version = "1.0.0"
+version = "1.0.1"
 license = "CC0-1.0"
 publish = false
 edition = "2024"

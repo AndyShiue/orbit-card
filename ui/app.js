@@ -266,7 +266,8 @@ function receive(event) {
       }
       $("artStatus").textContent = art.custom
         ? art.custom + " of " + Object.keys(art.images).length + " loaded" : "Built-in symbols";
-      $("artFolder").textContent = art.folder || "Could not locate the application folder.";
+      $("artFolder").textContent = art.folder || "Could not locate the artwork folder.";
+      $("finderHint").hidden = !macOS || !art.folder;
       if (art.skipped.length) {
         $("artStatus").textContent += " · " + art.skipped.length + " skipped";
         $("artSkipped").hidden = false;

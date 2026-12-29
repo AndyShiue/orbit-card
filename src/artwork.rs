@@ -22,19 +22,27 @@ pub struct Artwork {
 pub static ART: LazyLock<Artwork> = LazyLock::new(|| {
     let folder = std::env::current_exe()
         .ok()
-        .and_then(|exe| exe.parent().map(icon_folder))
+        .and_then(|exe| icon_folder(exe.parent()?, std::env::home_dir().as_deref()))
         .unwrap_or_default();
     Artwork::load(folder)
 });
 
-// Resolve relative to the binary, never the shell's working directory or the
-// location of an opened JSON file. In a checkout, keep a single local collection.
-fn icon_folder(bin: &Path) -> PathBuf {
-    let bin = crate::portable_dir(bin);
-    let portable = bin.join("assets").join("icons");
+fn icon_folder(bin: &Path, home: Option<&Path>) -> Option<PathBuf> {
+    let root = crate::portable_dir(bin);
+    let portable = root.join("assets").join("icons");
     if portable.is_dir() {
-        return portable;
+        return Some(portable);
     }
+
+    // Gatekeeper can launch a .app from a different temporary mount each time.
+    // Use the same per-user location for Finder launches and --render.
+    if root != bin {
+        return home
+            .filter(|path| path.is_absolute())
+            .map(|path| path.join("Library/Application Support/OrbitCard/assets/icons"));
+    }
+
+    // Development builds share the checkout's collection.
     let project = match bin.file_name().and_then(|n| n.to_str()) {
         Some("dist") => bin.parent(),
         Some("debug" | "release") => bin
@@ -47,9 +55,9 @@ fn icon_folder(bin: &Path) -> PathBuf {
         && root.join("Cargo.toml").is_file()
         && root.join("assets/catalog.json").is_file()
     {
-        return root.join("assets").join("icons");
+        return Some(root.join("assets").join("icons"));
     }
-    portable
+    Some(portable)
 }
 
 impl Artwork {
@@ -228,6 +236,45 @@ mod tests {
     }
 
     #[test]
+    fn mac_bundle_uses_the_same_icons_after_translocation() {
+        let temp = tempfile::tempdir().unwrap();
+        let home = temp.path().join("Users/Nova");
+        let icons = home.join("Library/Application Support/OrbitCard/assets/icons");
+        let bundle = Path::new("Orbit Card.app/Contents/MacOS");
+        let installed = temp.path().join("Applications").join(bundle);
+        let mounted = temp
+            .path()
+            .join("private/var/folders/tmp/T/AppTranslocation");
+        let first = mounted.join("first/d").join(bundle);
+        let second = mounted.join("second/d").join(bundle);
+        assert_eq!(icon_folder(&first, None), None);
+        assert_eq!(icon_folder(&first, Some(&home)).as_ref(), Some(&icons));
+        fs::create_dir_all(&icons).unwrap();
+        Pixmap::new(32, 32)
+            .unwrap()
+            .save_png(icons.join("metabits.png"))
+            .unwrap();
+        for bin in [&installed, &first, &second] {
+            let folder = icon_folder(bin, Some(&home)).unwrap();
+            assert_eq!(folder, icons);
+            let art = Artwork::load(folder);
+            assert_eq!(art.custom, 1);
+            assert_eq!(art.images["metabits"].width(), 32);
+        }
+        assert!(!mounted.exists());
+    }
+
+    #[test]
+    fn mac_bundle_respects_an_existing_portable_folder_even_when_empty() {
+        let temp = tempfile::tempdir().unwrap();
+        let base = temp.path().join("Orbit Card");
+        let portable = base.join("assets/icons");
+        fs::create_dir_all(&portable).unwrap();
+        let bin = base.join("Orbit Card.app/Contents/MacOS");
+        assert_eq!(icon_folder(&bin, Some(temp.path())), Some(portable));
+    }
+
+    #[test]
     fn portable_overrides_win_even_when_empty() {
         let temp = tempfile::tempdir().unwrap();
         let root = temp.path();
@@ -235,19 +282,19 @@ mod tests {
         fs::create_dir_all(&local).unwrap();
         for name in ["dist", "target/release", "target/debug", "other"] {
             let bin = root.join(name);
-            assert_eq!(icon_folder(&bin), bin.join("assets/icons"));
+            assert_eq!(icon_folder(&bin, None).unwrap(), bin.join("assets/icons"));
         }
         fs::write(root.join("Cargo.toml"), "").unwrap();
         fs::write(root.join("assets/catalog.json"), "{}").unwrap();
         for name in ["dist", "target/release", "target/debug"] {
             let bin = root.join(name);
-            assert_eq!(icon_folder(&bin), local);
+            assert_eq!(icon_folder(&bin, None).unwrap(), local);
             let portable = bin.join("assets/icons");
             fs::create_dir_all(&portable).unwrap();
-            assert_eq!(icon_folder(&bin), portable);
+            assert_eq!(icon_folder(&bin, None).unwrap(), portable);
         }
         assert_eq!(
-            icon_folder(&root.join("other")),
+            icon_folder(&root.join("other"), None).unwrap(),
             root.join("other/assets/icons")
         );
     }

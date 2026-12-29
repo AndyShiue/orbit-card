@@ -41,6 +41,8 @@ Orbit Card multiplies the selected augment bonuses for each stat. Upgrades, modu
 
 You can [replace the built-in symbols with your own PNGs](assets/ARTWORK.md). Exported cards include your chosen artwork. Saved JSON contains only progress data.
 
+On **macOS**, the app creates `~/Library/Application Support/OrbitCard/assets/icons` by default. In Finder, press **Shift–Command–G** and paste the path shown in **Overview → Custom artwork**. An existing `assets/icons` folder beside `Orbit Card.app` takes priority when the app can access it.
+
 ## Saved progress
 
 Orbit Card keeps the latest valid draft in `draft.json`. Save a separate copy before starting a new card.

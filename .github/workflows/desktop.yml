@@ -55,6 +55,34 @@ jobs:
       - name: Package Linux and macOS
         if: runner.os != 'Windows'
         run: bash scripts/package.sh
+      - name: Check artwork after moving the packaged Mac app
+        if: runner.os == 'macOS'
+        shell: bash
+        run: |
+          work=$(mktemp -d "$RUNNER_TEMP/orbit-art.XXXXXXXX")
+          export HOME="$work/home"
+          icons="$HOME/Library/Application Support/OrbitCard/assets/icons"
+          moved="$work/AppTranslocation/test/d"
+          mkdir -p "$icons" "$moved"
+          ditto -x -k dist/OrbitCard-*-macOS-*.zip "$work"
+          packages=( "$work"/OrbitCard-* )
+          package="${packages[0]}"
+          app="Orbit Card.app"
+          bin="$app/Contents/MacOS/orbit-card"
+          codesign --verify --strict "$package/$app"
+          "$package/$bin" --render example.json "$work/default.png"
+          cp assets/orbit.png "$icons/metabits.png"
+          "$package/$bin" --render example.json "$work/custom.png"
+          if cmp -s "$work/default.png" "$work/custom.png"; then
+            echo "The packaged app did not load the custom icon."
+            exit 1
+          fi
+          mv "$package/$app" "$moved/"
+          "$moved/$bin" --render example.json "$work/moved.png"
+          cmp "$work/custom.png" "$work/moved.png"
+          mkdir -p "$moved/assets/icons"
+          "$moved/$bin" --render example.json "$work/portable.png"
+          cmp "$work/default.png" "$work/portable.png"
       - uses: actions/upload-artifact@v7
         with:
           name: OrbitCard-${{ runner.os }}-${{ runner.arch }}

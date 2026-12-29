@@ -46,7 +46,10 @@ EOF
         plutil -lint "$app/Contents/Info.plist"
         codesign --force --sign - "$app"
         codesign --verify --strict "$app"
+        # Keep the packager's Application Support artwork out of the example.
+        mkdir "$out/assets/icons"
         "$exe" --render "$out/example.json" "$out/Example.png"
+        rmdir "$out/assets/icons"
         chmod 644 "$out/Example.png"
         archive="$name-macOS-$(uname -m).zip"
         ditto -c -k --keepParent "$out" "$stage/$archive"

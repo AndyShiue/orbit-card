@@ -1,6 +1,8 @@
 # Custom artwork
 
-1. Create `assets/icons` beside the executable or beside `Orbit Card.app` on macOS. **Overview → Custom artwork** shows the active folder.
+1. Open **Overview → Custom artwork** to see the active folder.
+   - **Windows and Linux** — Create `assets/icons` beside the executable.
+   - **macOS** — The app creates `~/Library/Application Support/OrbitCard/assets/icons` by default. In Finder, press **Shift–Command–G** and paste the displayed path. If you already have an `assets/icons` folder beside `Orbit Card.app`, the app uses it when accessible.
 2. Add any PNGs you have permission to use and share. Match the lowercase filenames below.
 3. Restart Orbit Card after adding or removing files. The panel lists skipped files. Missing or invalid images use the built-in symbols.
 

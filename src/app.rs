@@ -34,6 +34,12 @@ fn initialize(editor: State<'_, Editor>) -> Value {
         Progress::default()
     };
     let art = &*orbit_card::ART;
+    #[cfg(target_os = "macos")]
+    if !art.folder.as_os_str().is_empty()
+        && let Err(err) = fs::create_dir_all(&art.folder)
+    {
+        warning.get_or_insert_with(|| format!("Could not create the artwork folder. {err}"));
+    }
     json!({
         "type": "initial",
         "current": current,
