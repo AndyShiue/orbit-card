@@ -5,7 +5,7 @@ version = "1.0.0"
 publish = false
 edition = "2024"
 include = [
-    "/src/", "/ui/", "/examples/", "/scripts/", "/build.rs", "/README.md", "/example.json",
+    "/src/", "/ui/", "/examples/", "/scripts/", "/build.rs", "/README.md", "/example.json", "/Example.png",
     "/assets/*.svg", "/assets/*.ttf", "/assets/OFL.txt", "/assets/ARTWORK.md",
     "/assets/orbit.ico", "/assets/orbit.png", "/assets/catalog.json", "/tauri.conf.json",
 ]

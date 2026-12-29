@@ -9,6 +9,7 @@ OrbitCardData/
 
 # Exports or local builds made in the project root.
 /*.png
+!/Example.png
 /*.exe
 /OrbitCard*.zip
 /OrbitCard*.tar.gz

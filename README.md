@@ -2,6 +2,10 @@
 
 Orbit Card is an offline desktop app built with Rust and Tauri 2. Enter your *Cell to Singularity* stats to create a shareable PNG. No game installation or account is required.
 
+![Nova’s Research Level 86 progress card showing earnings, event badges, upgrades, modules, and augments](Example.png)
+
+*Generated from [example.json](example.json) using Orbit Card’s built-in symbols.*
+
 ## Run the app
 
 Extract the archive for your platform.
